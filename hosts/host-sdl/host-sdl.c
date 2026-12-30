@@ -181,7 +181,7 @@ void audiocb(void *userdata, SDL_AudioStream *stream, int additional_amount, int
 int main(int argc, char *argv[]) {
     uvm32_state_t *vmst = NULL;
     uint32_t max_instrs_per_run = 500000;
-    char c;
+    int c;
     const char *rom_filename = NULL;
     uint32_t extram_len = 0;
     uint32_t *extram_buf = NULL;

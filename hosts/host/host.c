@@ -151,7 +151,7 @@ int main(int argc, char *argv[]) {
     uvm32_state_t vmst;
     uint32_t max_instrs_per_run = 500000;
     clock_t start_time = clock() / (CLOCKS_PER_SEC / 1000);
-    char c;
+    int c;
     const char *rom_filename = NULL;
     uint32_t extram_len = 0;
     uint32_t *extram_buf = NULL;
